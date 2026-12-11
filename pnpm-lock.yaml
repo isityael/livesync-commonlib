@@ -9,10 +9,10 @@ importers:
   .:
     dependencies:
       '@aws-crypto/sha256-js':
-        specifier: 6.0.0
-        version: 6.0.0
+        specifier: 5.2.0
+        version: 5.2.0
       '@aws-sdk/client-s3':
-        specifier: ^3.1189.0
+        specifier: ^3.1152.0
         version: 3.1189.0
       '@smithy/fetch-http-handler':
         specifier: ^5.8.0
@@ -24,7 +24,7 @@ importers:
         specifier: ^4.6.3
         version: 4.6.3
       '@smithy/types':
-        specifier: ^4.21.0
+        specifier: ^4.19.0
         version: 4.21.0
       '@smithy/util-retry':
         specifier: ^4.6.2
@@ -45,7 +45,7 @@ importers:
         specifier: ^3.3.0
         version: 3.3.0
       fflate:
-        specifier: ^0.8.4
+        specifier: ^0.8.3
         version: 0.8.4
       hash-wasm:
         specifier: ^4.12.0
@@ -57,7 +57,7 @@ importers:
         specifier: ^15.0.2
         version: 15.0.3
       minimatch:
-        specifier: ^11.0.12
+        specifier: ^11.0.0
         version: 11.0.12
       octagonal-wheels:
         specifier: ^0.1.55
@@ -121,7 +121,7 @@ importers:
         specifier: ^14.2.0
         version: 14.2.0
       '@types/node':
-        specifier: ^26.6.12
+        specifier: ^26.6.5
         version: 26.6.12
       '@types/pouchdb':
         specifier: ^6.4.2
@@ -148,7 +148,7 @@ importers:
         specifier: ^0.1.1
         version: 0.1.1
       fake-indexeddb:
-        specifier: ^6.2.9
+        specifier: ^6.2.5
         version: 6.2.9
       prettier:
         specifier: 4.0.0-alpha.13
@@ -171,12 +171,12 @@ importers:
 
 packages:
 
-  '@aws-crypto/sha256-js@6.0.0':
-    resolution: {integrity: sha512-OkMz31HGwi8mWOLZ7NAS0ehQuzzLRKqa+FXtabXDX1Z/0M8mtGV+ifwGwO2JVDSjHig6HXYHhS4wdSVrvhgrdg==}
-    engines: {node: '>=18.0.0'}
+  '@aws-crypto/sha256-js@5.2.0':
+    resolution: {integrity: sha512-FFQQyu7edu4ufvIZ+OadFpHHOt+eSTBaYaki44c+akjg7qZg9oOQeLlk77F6tSYqjDAFClrHJk9tMf0HdVyOvA==}
+    engines: {node: '>=16.0.0'}
 
-  '@aws-crypto/util@6.0.0':
-    resolution: {integrity: sha512-Ijz9wtCekV9jPJSbo89qQBmXWKO8ZqnV85R60ODaov1mNEnZFUwA24Ew7ZpA0jgdQTQ9jOnJJrVkNkc2EOJRHA==}
+  '@aws-crypto/util@5.2.0':
+    resolution: {integrity: sha512-4RkU9EsI6ZpBve5fseQlGNUWKMa1RLPQ1dnjnQoe07ldfIzcsGb5hC5W0Dm7u423KWzawlrpbjXBrXCEv9zazQ==}
 
   '@aws-sdk/checksums@3.1002.9':
     resolution: {integrity: sha512-p6uSD4qGEqcHhe9nt9Q7j3cLD7WogBXgIN5q8y5puREscQbC182X9ls0BpHlQD0ww1K7M7lOa1N2uXqCJXrQ6A==}
@@ -237,10 +237,6 @@ packages:
   '@aws-sdk/token-providers@3.1188.0':
     resolution: {integrity: sha512-7E9voWpeCvUhMQpXWaaiLcBBosZQ70RTfktefD0gWE1RvP7qtAMTz7oN23BMI73T7uy8n7CI61X97PNgGdlRtQ==}
     engines: {node: '>=20.0.0'}
-
-  '@aws-sdk/types@3.413.0':
-    resolution: {integrity: sha512-j1xib0f/TazIFc5ySIKOlT1ujntRbaoG4LJFeEezz4ji03/wSJMI8Vi4KjzpBp8J1tTu0oRDnsxRIGixsUBeYQ==}
-    engines: {node: '>=14.0.0'}
 
   '@aws-sdk/types@3.975.2':
     resolution: {integrity: sha512-i5x3rnVFwM3ILVRDwCYDEFME/ij1peaqXyS0QiQprTMlUSkjIDp/YQ54KvUkKSjowovJstHVkqafog25RzfTTg==}
@@ -542,10 +538,6 @@ packages:
     resolution: {integrity: sha512-DssGno52pzZ5m6RlDtyKuBIpZNPg9pqgs0CnNDKz9IatxCsmvNmJNn5Zn6rf77MthZo9wf89OvZFhTY/RwxhxQ==}
     engines: {node: '>=18.0.0'}
 
-  '@smithy/core@3.41.1':
-    resolution: {integrity: sha512-24LyiHSY0R/MLcbTylurWXU6Uy4lzI6KJgsdzxkNnjT9/OLWc2zGPb/3k5AM1f0vcgCGrExanUG339t+TBiIrA==}
-    engines: {node: '>=18.0.0'}
-
   '@smithy/core@3.42.0':
     resolution: {integrity: sha512-qyh3zXvxCWOLWa6cyQEsyEDDIwUoBExz6cp5Aj2LOwbO3mgrFB8POL0wggbCXRrUt7gRDkgmVH3w2TP/UBiuFA==}
     engines: {node: '>=18.0.0'}
@@ -557,6 +549,10 @@ packages:
   '@smithy/fetch-http-handler@5.8.1':
     resolution: {integrity: sha512-h8BdMUrUBhMhMaeK7QqAdINRZezCGuYOCpcOZZ1ewxbHST9rdTd09xwNpvLTYfzDRehxQiReK4SKbdYZxBA+ew==}
     engines: {node: '>=18.0.0'}
+
+  '@smithy/is-array-buffer@2.2.0':
+    resolution: {integrity: sha512-GGP3O9QFD24uGeAXYUjwSTXARoqpZykHadOmA8G5vfJPK0/DC67qa//0qvqrJzL1xc8WQWX7/yc7fwudjPHPhA==}
+    engines: {node: '>=14.0.0'}
 
   '@smithy/md5-js@4.5.2':
     resolution: {integrity: sha512-EC8CXhy/Y3DHniNBPK63ECkYir91IpFhIbVOo/Z7y75hO3RMFY0v+b6MUPLVp0TBtTRo+A5uU73yqyrTecTJmw==}
@@ -578,21 +574,21 @@ packages:
     resolution: {integrity: sha512-pUD4rYByPT0JzealoFbIO5XkyeJxYjrXCjMAdKL16pOKH4aVIY3PnD3RUfWrHv0/NLxQDV4r/uS6RVDdB3sANw==}
     engines: {node: '>=18.0.0'}
 
-  '@smithy/types@2.12.0':
-    resolution: {integrity: sha512-QwYgloJ0sVNBeBuBs65cIkTbfzV/Q6ZNPCJ99EICFEdJYG50nGIY/uYXp+TbsdJReIuPr0a0kXmCvren3MbRRw==}
-    engines: {node: '>=14.0.0'}
-
   '@smithy/types@4.21.0':
     resolution: {integrity: sha512-4zXqqxCPZFUQ5ByaqaCrMCiaKo2aJ7df05sVEy+hdWMtDzNXIkPoy8S0ZpgYZSrBAii/3YtLAAkfq92lNeEd0g==}
     engines: {node: '>=18.0.0'}
+
+  '@smithy/util-buffer-from@2.2.0':
+    resolution: {integrity: sha512-IJdWBbTcMQ6DA0gdNhh/BwrLkDR+ADW5Kr1aZmd4k3DIF6ezMV4R2NIAmT08wQJ3yUK82thHWmC/TnK/wpMMIA==}
+    engines: {node: '>=14.0.0'}
 
   '@smithy/util-retry@4.6.2':
     resolution: {integrity: sha512-q6MXFNu+W4ZCNdNKutzDLP/Hzumd1FU9CQX++P/7ylanYIYiGhgZwSzwZWAw+G1RNcfY+RBYv61XcGlSYhj+BA==}
     engines: {node: '>=18.0.0'}
 
-  '@smithy/util-utf8@4.5.2':
-    resolution: {integrity: sha512-7wNWV7SugHpcMA7uzEawJNpE0GrasXM7a9E+1+Wm6NxVuDClESac/AKt+G7jMZNUz5vBLWqKlqVV7Sv7AtUr6Q==}
-    engines: {node: '>=18.0.0'}
+  '@smithy/util-utf8@2.3.0':
+    resolution: {integrity: sha512-R8Rdn8Hy72KKcebgLiv8jQcQkXoLMOGGv5uI1/k0l+snqkOzQ1R0ChUBCxWMlBsFMekWjq0wRudIweFs7sKT5A==}
+    engines: {node: '>=14.0.0'}
 
   '@sveltejs/acorn-typescript@1.0.13':
     resolution: {integrity: sha512-wgKggnhZVL9Bfx1OaKKTrYY9BFRk6C8UAkQNUcIv1+llzYrIqy+RZm5HPKzn0NpEBvTVhTqB4kQyllZywsRBRQ==}
@@ -1374,9 +1370,6 @@ packages:
   transform-pouch@2.0.0:
     resolution: {integrity: sha512-nDZovo0U5o0UdMNL93fMQgGjrwH9h4F/a7qqRTnF6cVA+FfgyXiJPTrSuD+LmWSO7r2deZt0P0oeCD8hkgxl5g==}
 
-  tslib@2.6.3:
-    resolution: {integrity: sha512-xNvxJEOUiWPGhUuUdQgAJPKOOJfGnIyKySOc09XkKsgdUV/3E2zvwZYdejjmRgPCgcym1juLH3226yA7sEFJKQ==}
-
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
@@ -1521,17 +1514,17 @@ packages:
 
 snapshots:
 
-  '@aws-crypto/sha256-js@6.0.0':
+  '@aws-crypto/sha256-js@5.2.0':
     dependencies:
-      '@aws-crypto/util': 6.0.0
-      '@aws-sdk/types': 3.413.0
-      tslib: 2.6.3
+      '@aws-crypto/util': 5.2.0
+      '@aws-sdk/types': 3.975.2
+      tslib: 2.9.1
 
-  '@aws-crypto/util@6.0.0':
+  '@aws-crypto/util@5.2.0':
     dependencies:
-      '@aws-sdk/types': 3.413.0
-      '@smithy/util-utf8': 4.5.2
-      tslib: 2.6.3
+      '@aws-sdk/types': 3.975.2
+      '@smithy/util-utf8': 2.3.0
+      tslib: 2.9.1
 
   '@aws-sdk/checksums@3.1002.9':
     dependencies:
@@ -1685,11 +1678,6 @@ snapshots:
       '@smithy/core': 3.42.0
       '@smithy/types': 4.21.0
       tslib: 2.9.1
-
-  '@aws-sdk/types@3.413.0':
-    dependencies:
-      '@smithy/types': 2.12.0
-      tslib: 2.6.3
 
   '@aws-sdk/types@3.975.2':
     dependencies:
@@ -1863,11 +1851,6 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@smithy/core@3.41.1':
-    dependencies:
-      '@smithy/types': 4.21.0
-      tslib: 2.9.1
-
   '@smithy/core@3.42.0':
     dependencies:
       '@smithy/types': 4.21.0
@@ -1883,6 +1866,10 @@ snapshots:
     dependencies:
       '@smithy/core': 3.40.0
       '@smithy/types': 4.21.0
+      tslib: 2.9.1
+
+  '@smithy/is-array-buffer@2.2.0':
+    dependencies:
       tslib: 2.9.1
 
   '@smithy/md5-js@4.5.2':
@@ -1913,12 +1900,13 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@smithy/types@2.12.0':
-    dependencies:
-      tslib: 2.6.3
-
   '@smithy/types@4.21.0':
     dependencies:
+      tslib: 2.9.1
+
+  '@smithy/util-buffer-from@2.2.0':
+    dependencies:
+      '@smithy/is-array-buffer': 2.2.0
       tslib: 2.9.1
 
   '@smithy/util-retry@4.6.2':
@@ -1926,10 +1914,10 @@ snapshots:
       '@smithy/core': 3.38.1
       tslib: 2.9.1
 
-  '@smithy/util-utf8@4.5.2':
+  '@smithy/util-utf8@2.3.0':
     dependencies:
-      '@smithy/core': 3.41.1
-      tslib: 2.6.3
+      '@smithy/util-buffer-from': 2.2.0
+      tslib: 2.9.1
 
   '@sveltejs/acorn-typescript@1.0.13(acorn@8.19.0)':
     dependencies:
@@ -2761,8 +2749,6 @@ snapshots:
   transform-pouch@2.0.0:
     dependencies:
       pouchdb-wrappers: 5.0.0
-
-  tslib@2.6.3: {}
 
   tslib@2.9.1: {}
 

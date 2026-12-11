@@ -46,6 +46,13 @@
       "automerge": false
     },
     {
+      "description": "AWS SHA-256 6.0.0 has extensionless ESM imports that fail in the Node package smoke test. Revisit after a compatible release.",
+      "matchPackageNames": [
+        "@aws-crypto/sha256-js"
+      ],
+      "allowedVersions": "!/^6[.]0[.]0$/"
+    },
+    {
       "description": "Trystero 0.27 changes room callbacks and removes exports used by this package. Revisit after a tested API migration.",
       "matchPackageNames": [
         "@trystero-p2p/nostr"
